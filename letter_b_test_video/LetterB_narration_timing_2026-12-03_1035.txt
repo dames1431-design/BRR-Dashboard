@@ -1,0 +1,26 @@
+LETTER B TEST VIDEO. NARRATION AND TIMING SHEET
+Updated 2026-12-03 (time in file name)
+
+Video length: 25.0 seconds, 1920 x 1080, 30 frames per second.
+Voice to record: a warm, calm adult woman, unhurried, with a clear pause between each of the five words.
+Narration words are exactly the words below and nothing else.
+
+Scene 1  (0.0 s to 6.0 s)
+  Narration starts at 0.6 s:
+  "The Talking Portraits stirred first."
+  On screen: the same caption, from 0.4 s to 5.6 s.
+
+Scene 2  (6.0 s to 17.0 s)
+  Narration, one word at a time, each word spoken as the word lights up:
+  "Ball… big… bed… bus… bell…"
+    ball  lights at  6.6 s
+    big   lights at  8.6 s
+    bed   lights at 10.6 s
+    bus   lights at 12.6 s
+    bell  lights at 14.6 s
+  All five words stay on screen from 14.6 s to the end.
+
+Scene 3  (17.0 s to 25.0 s)
+  Narration starts at 17.8 s:
+  "LISTEN means hear each whole word before we study its parts."
+  On screen: the same caption, from 17.6 s to 25.0 s, with the five words above it.
