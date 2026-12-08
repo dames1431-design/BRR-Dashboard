@@ -23,3 +23,9 @@ Claude Code: explain files, agents, and commands in plain English as you go, bri
 `brr-predictive-dashboard-full.zip` holds a React prototype (BRR Predictive Dashboard). It
 scores reading risk across five language domains and six meaning categories and recommends
 Beyond Phonics actions. Do not unzip into the repo root without being asked.
+
+## Progress log and morning check-in
+- `revenue-agent-team/PROGRESS.md` is the running diary (newest entry on top). At the end of
+  each working session, add an entry: date, what was done, what is next, and the prompt topics.
+- A scheduled task named "Morning check-in" wakes this project daily at 7:45 am Central and
+  reports where we left off, the last few prompt topics, and the suggested next step.
