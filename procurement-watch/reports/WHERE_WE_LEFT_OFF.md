@@ -1,8 +1,9 @@
 # Where we left off (BRR Procurement Watch)
 
-Updated: 2026-11-19 evening Central (session work paused after this).
+Updated: 2026-12-15 morning Central.
 
 ## Last prompt topics (most recent first)
+0. "any jobs" (12/15): quick direct-source sweep; 3 new postings (CPS CSI supplemental RFQ 1/15, DPSCD Summer Enrichment Managing Partner 12/21, Fort Bend instructional supplies catalog 1/27). See reports/2026-12-15_quick_sweep.md.
 1. Daily 8 am Central reminder of where we left off + recent prompt topics (set up as a scheduled task).
 2. CPS crawl: is the $20M Professional Learning Services RFQ posted? (No. Buying Plan row 43 only; Bonfire open feed has none. Nonpublic Title I successor 22-0824-EX2 not on any sheet; no renewal clause, so a spring-2027 RFP is more likely than a renewal.)
 3. Run 3 of the watch (reports/2026-11-19_run3_daily_watch.md).
